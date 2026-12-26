@@ -1,0 +1,49 @@
+site_id,site_code,name,region,site_type,longitude,latitude,elevation_m,installed_on
+1,SYN-001,Fictional Milan urban site 1,Milan urban,air_quality,9.285271,45.481079,264,2021-07-01
+2,SYN-002,Fictional Milan urban site 2,Milan urban,river,9.149933,45.462915,215,2021-04-01
+3,SYN-003,Fictional Milan urban site 3,Milan urban,urban_green,9.109606,45.513402,272,2021-10-01
+4,SYN-004,Fictional Milan urban site 4,Milan urban,soil,9.182478,45.447428,261,2022-01-01
+5,SYN-005,Fictional Milan urban site 5,Milan urban,air_quality,9.264563,45.51998,197,2021-09-01
+6,SYN-006,Fictional Milan urban site 6,Milan urban,river,9.12401,45.514352,177,2021-09-01
+7,SYN-007,Fictional Milan urban site 7,Milan urban,urban_green,9.195556,45.463665,187,2021-10-01
+8,SYN-008,Fictional Milan urban site 8,Milan urban,soil,9.112956,45.411445,252,2022-04-01
+9,SYN-009,Fictional Po plain west site 1,Po plain west,air_quality,8.674084,45.357592,266,2023-04-01
+10,SYN-010,Fictional Po plain west site 2,Po plain west,river,8.721768,45.184519,220,2022-11-01
+11,SYN-011,Fictional Po plain west site 3,Po plain west,urban_green,8.769336,45.273342,111,2023-03-01
+12,SYN-012,Fictional Po plain west site 4,Po plain west,soil,8.851486,45.24615,95,2023-08-01
+13,SYN-013,Fictional Po plain west site 5,Po plain west,air_quality,8.856896,45.333038,129,2022-05-01
+14,SYN-014,Fictional Po plain west site 6,Po plain west,river,8.870801,45.325005,116,2023-05-01
+15,SYN-015,Fictional Po plain west site 7,Po plain west,urban_green,8.890628,45.1469,85,2022-06-01
+16,SYN-016,Fictional Po plain west site 8,Po plain west,soil,8.939161,45.128904,147,2021-07-01
+17,SYN-017,Fictional Po plain east site 1,Po plain east,air_quality,10.445553,45.288185,180,2023-01-01
+18,SYN-018,Fictional Po plain east site 2,Po plain east,river,10.270699,45.139531,206,2022-04-01
+19,SYN-019,Fictional Po plain east site 3,Po plain east,urban_green,10.34119,45.245094,293,2021-04-01
+20,SYN-020,Fictional Po plain east site 4,Po plain east,soil,10.257598,45.075462,199,2023-03-01
+21,SYN-021,Fictional Po plain east site 5,Po plain east,air_quality,10.321456,45.061722,84,2022-08-01
+22,SYN-022,Fictional Po plain east site 6,Po plain east,river,10.423861,45.182467,74,2022-09-01
+23,SYN-023,Fictional Po plain east site 7,Po plain east,urban_green,10.325658,45.038219,143,2023-04-01
+24,SYN-024,Fictional Po plain east site 8,Po plain east,soil,10.154159,45.198097,278,2023-06-01
+25,SYN-025,Fictional Pre-Alps site 1,Pre-Alps,air_quality,9.543366,45.844989,517,2023-05-01
+26,SYN-026,Fictional Pre-Alps site 2,Pre-Alps,river,9.317962,45.849002,119,2023-01-01
+27,SYN-027,Fictional Pre-Alps site 3,Pre-Alps,urban_green,9.57722,45.912302,1097,2023-05-01
+28,SYN-028,Fictional Pre-Alps site 4,Pre-Alps,soil,9.60171,45.827394,1520,2021-02-01
+29,SYN-029,Fictional Pre-Alps site 5,Pre-Alps,air_quality,9.298362,45.787294,440,2021-06-01
+30,SYN-030,Fictional Pre-Alps site 6,Pre-Alps,river,9.37854,45.887819,101,2021-05-01
+31,SYN-031,Fictional Pre-Alps site 7,Pre-Alps,urban_green,9.372353,45.91557,530,2021-10-01
+32,SYN-032,Fictional Pre-Alps site 8,Pre-Alps,soil,9.49844,45.776478,1578,2021-07-01
+33,SYN-033,Fictional Alps site 1,Alps,air_quality,9.81933,46.156245,583,2023-12-01
+34,SYN-034,Fictional Alps site 2,Alps,river,9.87146,46.271554,715,2022-01-01
+35,SYN-035,Fictional Alps site 3,Alps,urban_green,9.890837,46.398047,133,2023-12-01
+36,SYN-036,Fictional Alps site 4,Alps,soil,10.060533,46.246335,1345,2023-04-01
+37,SYN-037,Fictional Alps site 5,Alps,air_quality,9.68048,46.268712,848,2023-01-01
+38,SYN-038,Fictional Alps site 6,Alps,river,9.655493,46.133189,1225,2021-01-01
+39,SYN-039,Fictional Alps site 7,Alps,urban_green,10.025447,46.142911,737,2022-12-01
+40,SYN-040,Fictional Alps site 8,Alps,soil,9.897373,46.138877,590,2021-09-01
+41,SYN-041,Fictional Oltrepo Pavese site 1,Oltrepo Pavese,air_quality,9.234136,44.979037,146,2022-02-01
+42,SYN-042,Fictional Oltrepo Pavese site 2,Oltrepo Pavese,river,9.00265,44.951451,84,2023-07-01
+43,SYN-043,Fictional Oltrepo Pavese site 3,Oltrepo Pavese,urban_green,9.022118,44.882249,170,2022-06-01
+44,SYN-044,Fictional Oltrepo Pavese site 4,Oltrepo Pavese,soil,9.197792,44.984953,213,2022-11-01
+45,SYN-045,Fictional Oltrepo Pavese site 5,Oltrepo Pavese,air_quality,9.068478,44.894511,281,2022-11-01
+46,SYN-046,Fictional Oltrepo Pavese site 6,Oltrepo Pavese,river,9.095813,45.037749,209,2021-12-01
+47,SYN-047,Fictional Oltrepo Pavese site 7,Oltrepo Pavese,urban_green,9.056712,44.960433,180,2023-03-01
+48,SYN-048,Fictional Oltrepo Pavese site 8,Oltrepo Pavese,soil,9.123578,44.862131,294,2023-07-01

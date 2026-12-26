@@ -1,0 +1,896 @@
+{
+ "q1_inside_protected_areas": [
+  {
+   "site_code": "SYN-005",
+   "region": "Milan urban",
+   "area": "Fictional Protected Area 1"
+  },
+  {
+   "site_code": "SYN-017",
+   "region": "Po plain east",
+   "area": "Fictional Protected Area 3"
+  },
+  {
+   "site_code": "SYN-019",
+   "region": "Po plain east",
+   "area": "Fictional Protected Area 3"
+  },
+  {
+   "site_code": "SYN-022",
+   "region": "Po plain east",
+   "area": "Fictional Protected Area 3"
+  },
+  {
+   "site_code": "SYN-025",
+   "region": "Pre-Alps",
+   "area": "Fictional Protected Area 4"
+  },
+  {
+   "site_code": "SYN-027",
+   "region": "Pre-Alps",
+   "area": "Fictional Protected Area 4"
+  },
+  {
+   "site_code": "SYN-046",
+   "region": "Oltrepo Pavese",
+   "area": "Fictional Protected Area 6"
+  },
+  {
+   "site_code": "SYN-047",
+   "region": "Oltrepo Pavese",
+   "area": "Fictional Protected Area 6"
+  }
+ ],
+ "q2_within_5km_buffer": [
+  {
+   "site_code": "SYN-028",
+   "region": "Pre-Alps",
+   "area": "Fictional Protected Area 4",
+   "distance_m": 1206
+  },
+  {
+   "site_code": "SYN-042",
+   "region": "Oltrepo Pavese",
+   "area": "Fictional Protected Area 6",
+   "distance_m": 1216
+  },
+  {
+   "site_code": "SYN-034",
+   "region": "Alps",
+   "area": "Fictional Protected Area 5",
+   "distance_m": 1410
+  },
+  {
+   "site_code": "SYN-001",
+   "region": "Milan urban",
+   "area": "Fictional Protected Area 1",
+   "distance_m": 1735
+  },
+  {
+   "site_code": "SYN-014",
+   "region": "Po plain west",
+   "area": "Fictional Protected Area 2",
+   "distance_m": 2356
+  },
+  {
+   "site_code": "SYN-013",
+   "region": "Po plain west",
+   "area": "Fictional Protected Area 2",
+   "distance_m": 2950
+  },
+  {
+   "site_code": "SYN-036",
+   "region": "Alps",
+   "area": "Fictional Protected Area 5",
+   "distance_m": 3537
+  },
+  {
+   "site_code": "SYN-044",
+   "region": "Oltrepo Pavese",
+   "area": "Fictional Protected Area 6",
+   "distance_m": 3717
+  },
+  {
+   "site_code": "SYN-045",
+   "region": "Oltrepo Pavese",
+   "area": "Fictional Protected Area 6",
+   "distance_m": 4656
+  }
+ ],
+ "q3_nearest_protected_area": [
+  {
+   "site_code": "SYN-010",
+   "region": "Po plain west",
+   "nearest_area": "Fictional Protected Area 2",
+   "distance_m": 20142
+  },
+  {
+   "site_code": "SYN-038",
+   "region": "Alps",
+   "nearest_area": "Fictional Protected Area 4",
+   "distance_m": 19302
+  },
+  {
+   "site_code": "SYN-023",
+   "region": "Po plain east",
+   "nearest_area": "Fictional Protected Area 3",
+   "distance_m": 16577
+  },
+  {
+   "site_code": "SYN-029",
+   "region": "Pre-Alps",
+   "nearest_area": "Fictional Protected Area 4",
+   "distance_m": 16566
+  },
+  {
+   "site_code": "SYN-020",
+   "region": "Po plain east",
+   "nearest_area": "Fictional Protected Area 3",
+   "distance_m": 15708
+  },
+  {
+   "site_code": "SYN-009",
+   "region": "Po plain west",
+   "nearest_area": "Fictional Protected Area 2",
+   "distance_m": 15537
+  },
+  {
+   "site_code": "SYN-037",
+   "region": "Alps",
+   "nearest_area": "Fictional Protected Area 5",
+   "distance_m": 15507
+  },
+  {
+   "site_code": "SYN-021",
+   "region": "Po plain east",
+   "nearest_area": "Fictional Protected Area 3",
+   "distance_m": 14253
+  },
+  {
+   "site_code": "SYN-024",
+   "region": "Po plain east",
+   "nearest_area": "Fictional Protected Area 3",
+   "distance_m": 13854
+  },
+  {
+   "site_code": "SYN-033",
+   "region": "Alps",
+   "nearest_area": "Fictional Protected Area 5",
+   "distance_m": 12746
+  },
+  {
+   "site_code": "SYN-026",
+   "region": "Pre-Alps",
+   "nearest_area": "Fictional Protected Area 4",
+   "distance_m": 12600
+  },
+  {
+   "site_code": "SYN-040",
+   "region": "Alps",
+   "nearest_area": "Fictional Protected Area 5",
+   "distance_m": 12541
+  },
+  {
+   "site_code": "SYN-015",
+   "region": "Po plain west",
+   "nearest_area": "Fictional Protected Area 6",
+   "distance_m": 12454
+  },
+  {
+   "site_code": "SYN-039",
+   "region": "Alps",
+   "nearest_area": "Fictional Protected Area 5",
+   "distance_m": 12358
+  },
+  {
+   "site_code": "SYN-011",
+   "region": "Po plain west",
+   "nearest_area": "Fictional Protected Area 2",
+   "distance_m": 11821
+  },
+  {
+   "site_code": "SYN-002",
+   "region": "Milan urban",
+   "nearest_area": "Fictional Protected Area 1",
+   "distance_m": 9933
+  },
+  {
+   "site_code": "SYN-008",
+   "region": "Milan urban",
+   "nearest_area": "Fictional Protected Area 2",
+   "distance_m": 9706
+  },
+  {
+   "site_code": "SYN-003",
+   "region": "Milan urban",
+   "nearest_area": "Fictional Protected Area 1",
+   "distance_m": 9667
+  },
+  {
+   "site_code": "SYN-018",
+   "region": "Po plain east",
+   "nearest_area": "Fictional Protected Area 3",
+   "distance_m": 9610
+  },
+  {
+   "site_code": "SYN-004",
+   "region": "Milan urban",
+   "nearest_area": "Fictional Protected Area 1",
+   "distance_m": 9420
+  },
+  {
+   "site_code": "SYN-048",
+   "region": "Oltrepo Pavese",
+   "nearest_area": "Fictional Protected Area 6",
+   "distance_m": 9253
+  },
+  {
+   "site_code": "SYN-006",
+   "region": "Milan urban",
+   "nearest_area": "Fictional Protected Area 1",
+   "distance_m": 8564
+  },
+  {
+   "site_code": "SYN-016",
+   "region": "Po plain west",
+   "nearest_area": "Fictional Protected Area 6",
+   "distance_m": 8528
+  },
+  {
+   "site_code": "SYN-031",
+   "region": "Pre-Alps",
+   "nearest_area": "Fictional Protected Area 4",
+   "distance_m": 8325
+  },
+  {
+   "site_code": "SYN-012",
+   "region": "Po plain west",
+   "nearest_area": "Fictional Protected Area 2",
+   "distance_m": 8165
+  },
+  {
+   "site_code": "SYN-030",
+   "region": "Pre-Alps",
+   "nearest_area": "Fictional Protected Area 4",
+   "distance_m": 7468
+  },
+  {
+   "site_code": "SYN-007",
+   "region": "Milan urban",
+   "nearest_area": "Fictional Protected Area 1",
+   "distance_m": 7411
+  },
+  {
+   "site_code": "SYN-043",
+   "region": "Oltrepo Pavese",
+   "nearest_area": "Fictional Protected Area 6",
+   "distance_m": 7116
+  },
+  {
+   "site_code": "SYN-032",
+   "region": "Pre-Alps",
+   "nearest_area": "Fictional Protected Area 4",
+   "distance_m": 6654
+  },
+  {
+   "site_code": "SYN-041",
+   "region": "Oltrepo Pavese",
+   "nearest_area": "Fictional Protected Area 6",
+   "distance_m": 6644
+  },
+  {
+   "site_code": "SYN-035",
+   "region": "Alps",
+   "nearest_area": "Fictional Protected Area 5",
+   "distance_m": 6523
+  },
+  {
+   "site_code": "SYN-045",
+   "region": "Oltrepo Pavese",
+   "nearest_area": "Fictional Protected Area 6",
+   "distance_m": 4656
+  },
+  {
+   "site_code": "SYN-044",
+   "region": "Oltrepo Pavese",
+   "nearest_area": "Fictional Protected Area 6",
+   "distance_m": 3717
+  },
+  {
+   "site_code": "SYN-036",
+   "region": "Alps",
+   "nearest_area": "Fictional Protected Area 5",
+   "distance_m": 3537
+  },
+  {
+   "site_code": "SYN-013",
+   "region": "Po plain west",
+   "nearest_area": "Fictional Protected Area 2",
+   "distance_m": 2950
+  },
+  {
+   "site_code": "SYN-014",
+   "region": "Po plain west",
+   "nearest_area": "Fictional Protected Area 2",
+   "distance_m": 2356
+  },
+  {
+   "site_code": "SYN-001",
+   "region": "Milan urban",
+   "nearest_area": "Fictional Protected Area 1",
+   "distance_m": 1735
+  },
+  {
+   "site_code": "SYN-034",
+   "region": "Alps",
+   "nearest_area": "Fictional Protected Area 5",
+   "distance_m": 1410
+  },
+  {
+   "site_code": "SYN-042",
+   "region": "Oltrepo Pavese",
+   "nearest_area": "Fictional Protected Area 6",
+   "distance_m": 1216
+  },
+  {
+   "site_code": "SYN-028",
+   "region": "Pre-Alps",
+   "nearest_area": "Fictional Protected Area 4",
+   "distance_m": 1206
+  },
+  {
+   "site_code": "SYN-005",
+   "region": "Milan urban",
+   "nearest_area": "Fictional Protected Area 1",
+   "distance_m": 0
+  },
+  {
+   "site_code": "SYN-017",
+   "region": "Po plain east",
+   "nearest_area": "Fictional Protected Area 3",
+   "distance_m": 0
+  },
+  {
+   "site_code": "SYN-019",
+   "region": "Po plain east",
+   "nearest_area": "Fictional Protected Area 3",
+   "distance_m": 0
+  },
+  {
+   "site_code": "SYN-022",
+   "region": "Po plain east",
+   "nearest_area": "Fictional Protected Area 3",
+   "distance_m": 0
+  },
+  {
+   "site_code": "SYN-025",
+   "region": "Pre-Alps",
+   "nearest_area": "Fictional Protected Area 4",
+   "distance_m": 0
+  },
+  {
+   "site_code": "SYN-027",
+   "region": "Pre-Alps",
+   "nearest_area": "Fictional Protected Area 4",
+   "distance_m": 0
+  },
+  {
+   "site_code": "SYN-046",
+   "region": "Oltrepo Pavese",
+   "nearest_area": "Fictional Protected Area 6",
+   "distance_m": 0
+  },
+  {
+   "site_code": "SYN-047",
+   "region": "Oltrepo Pavese",
+   "nearest_area": "Fictional Protected Area 6",
+   "distance_m": 0
+  }
+ ],
+ "q4_exceedances_2026_by_region": [
+  {
+   "region": "Alps",
+   "indicator": "ndvi",
+   "exceedances": 2,
+   "observations": 70,
+   "rate_pct": 2.9
+  },
+  {
+   "region": "Alps",
+   "indicator": "nitrate",
+   "exceedances": 0,
+   "observations": 23,
+   "rate_pct": 0.0
+  },
+  {
+   "region": "Alps",
+   "indicator": "no2",
+   "exceedances": 0,
+   "observations": 22,
+   "rate_pct": 0.0
+  },
+  {
+   "region": "Alps",
+   "indicator": "pm25",
+   "exceedances": 0,
+   "observations": 47,
+   "rate_pct": 0.0
+  },
+  {
+   "region": "Alps",
+   "indicator": "temp_anomaly",
+   "exceedances": 19,
+   "observations": 94,
+   "rate_pct": 20.2
+  },
+  {
+   "region": "Milan urban",
+   "indicator": "ndvi",
+   "exceedances": 45,
+   "observations": 72,
+   "rate_pct": 62.5
+  },
+  {
+   "region": "Milan urban",
+   "indicator": "nitrate",
+   "exceedances": 0,
+   "observations": 24,
+   "rate_pct": 0.0
+  },
+  {
+   "region": "Milan urban",
+   "indicator": "no2",
+   "exceedances": 8,
+   "observations": 23,
+   "rate_pct": 34.8
+  },
+  {
+   "region": "Milan urban",
+   "indicator": "pm25",
+   "exceedances": 26,
+   "observations": 47,
+   "rate_pct": 55.3
+  },
+  {
+   "region": "Milan urban",
+   "indicator": "temp_anomaly",
+   "exceedances": 13,
+   "observations": 95,
+   "rate_pct": 13.7
+  },
+  {
+   "region": "Oltrepo Pavese",
+   "indicator": "ndvi",
+   "exceedances": 2,
+   "observations": 70,
+   "rate_pct": 2.9
+  },
+  {
+   "region": "Oltrepo Pavese",
+   "indicator": "nitrate",
+   "exceedances": 0,
+   "observations": 24,
+   "rate_pct": 0.0
+  },
+  {
+   "region": "Oltrepo Pavese",
+   "indicator": "no2",
+   "exceedances": 0,
+   "observations": 24,
+   "rate_pct": 0.0
+  },
+  {
+   "region": "Oltrepo Pavese",
+   "indicator": "pm25",
+   "exceedances": 0,
+   "observations": 45,
+   "rate_pct": 0.0
+  },
+  {
+   "region": "Oltrepo Pavese",
+   "indicator": "temp_anomaly",
+   "exceedances": 16,
+   "observations": 95,
+   "rate_pct": 16.8
+  },
+  {
+   "region": "Po plain east",
+   "indicator": "ndvi",
+   "exceedances": 7,
+   "observations": 72,
+   "rate_pct": 9.7
+  },
+  {
+   "region": "Po plain east",
+   "indicator": "nitrate",
+   "exceedances": 1,
+   "observations": 23,
+   "rate_pct": 4.3
+  },
+  {
+   "region": "Po plain east",
+   "indicator": "no2",
+   "exceedances": 0,
+   "observations": 24,
+   "rate_pct": 0.0
+  },
+  {
+   "region": "Po plain east",
+   "indicator": "pm25",
+   "exceedances": 20,
+   "observations": 47,
+   "rate_pct": 42.6
+  },
+  {
+   "region": "Po plain east",
+   "indicator": "temp_anomaly",
+   "exceedances": 16,
+   "observations": 94,
+   "rate_pct": 17.0
+  },
+  {
+   "region": "Po plain west",
+   "indicator": "ndvi",
+   "exceedances": 13,
+   "observations": 70,
+   "rate_pct": 18.6
+  },
+  {
+   "region": "Po plain west",
+   "indicator": "nitrate",
+   "exceedances": 1,
+   "observations": 24,
+   "rate_pct": 4.2
+  },
+  {
+   "region": "Po plain west",
+   "indicator": "no2",
+   "exceedances": 1,
+   "observations": 23,
+   "rate_pct": 4.3
+  },
+  {
+   "region": "Po plain west",
+   "indicator": "pm25",
+   "exceedances": 14,
+   "observations": 46,
+   "rate_pct": 30.4
+  },
+  {
+   "region": "Po plain west",
+   "indicator": "temp_anomaly",
+   "exceedances": 17,
+   "observations": 95,
+   "rate_pct": 17.9
+  },
+  {
+   "region": "Pre-Alps",
+   "indicator": "ndvi",
+   "exceedances": 0,
+   "observations": 72,
+   "rate_pct": 0.0
+  },
+  {
+   "region": "Pre-Alps",
+   "indicator": "nitrate",
+   "exceedances": 0,
+   "observations": 23,
+   "rate_pct": 0.0
+  },
+  {
+   "region": "Pre-Alps",
+   "indicator": "no2",
+   "exceedances": 0,
+   "observations": 24,
+   "rate_pct": 0.0
+  },
+  {
+   "region": "Pre-Alps",
+   "indicator": "pm25",
+   "exceedances": 1,
+   "observations": 47,
+   "rate_pct": 2.1
+  },
+  {
+   "region": "Pre-Alps",
+   "indicator": "temp_anomaly",
+   "exceedances": 17,
+   "observations": 93,
+   "rate_pct": 18.3
+  }
+ ],
+ "q5_nearest_neighbour_sites": [
+  {
+   "site_code": "SYN-037",
+   "region": "Alps",
+   "nearest_site": "SYN-034",
+   "distance_m": 14683
+  },
+  {
+   "site_code": "SYN-035",
+   "region": "Alps",
+   "nearest_site": "SYN-034",
+   "distance_m": 14144
+  },
+  {
+   "site_code": "SYN-034",
+   "region": "Alps",
+   "nearest_site": "SYN-033",
+   "distance_m": 13435
+  },
+  {
+   "site_code": "SYN-038",
+   "region": "Alps",
+   "nearest_site": "SYN-033",
+   "distance_m": 12880
+  },
+  {
+   "site_code": "SYN-009",
+   "region": "Po plain west",
+   "nearest_site": "SYN-011",
+   "distance_m": 11968
+  },
+  {
+   "site_code": "SYN-036",
+   "region": "Alps",
+   "nearest_site": "SYN-039",
+   "distance_m": 11813
+  },
+  {
+   "site_code": "SYN-024",
+   "region": "Po plain east",
+   "nearest_site": "SYN-018",
+   "distance_m": 11220
+  },
+  {
+   "site_code": "SYN-010",
+   "region": "Po plain west",
+   "nearest_site": "SYN-011",
+   "distance_m": 10556
+  },
+  {
+   "site_code": "SYN-039",
+   "region": "Alps",
+   "nearest_site": "SYN-040",
+   "distance_m": 9878
+  },
+  {
+   "site_code": "SYN-022",
+   "region": "Po plain east",
+   "nearest_site": "SYN-019",
+   "distance_m": 9510
+  },
+  {
+   "site_code": "SYN-017",
+   "region": "Po plain east",
+   "nearest_site": "SYN-019",
+   "distance_m": 9469
+  },
+  {
+   "site_code": "SYN-019",
+   "region": "Po plain east",
+   "nearest_site": "SYN-017",
+   "distance_m": 9469
+  },
+  {
+   "site_code": "SYN-046",
+   "region": "Oltrepo Pavese",
+   "nearest_site": "SYN-047",
+   "distance_m": 9130
+  },
+  {
+   "site_code": "SYN-032",
+   "region": "Pre-Alps",
+   "nearest_site": "SYN-025",
+   "distance_m": 8376
+  },
+  {
+   "site_code": "SYN-027",
+   "region": "Pre-Alps",
+   "nearest_site": "SYN-025",
+   "distance_m": 7930
+  },
+  {
+   "site_code": "SYN-018",
+   "region": "Po plain east",
+   "nearest_site": "SYN-020",
+   "distance_m": 7198
+  },
+  {
+   "site_code": "SYN-011",
+   "region": "Po plain west",
+   "nearest_site": "SYN-012",
+   "distance_m": 7105
+  },
+  {
+   "site_code": "SYN-012",
+   "region": "Po plain west",
+   "nearest_site": "SYN-011",
+   "distance_m": 7105
+  },
+  {
+   "site_code": "SYN-029",
+   "region": "Pre-Alps",
+   "nearest_site": "SYN-026",
+   "distance_m": 7028
+  },
+  {
+   "site_code": "SYN-008",
+   "region": "Milan urban",
+   "nearest_site": "SYN-002",
+   "distance_m": 6409
+  },
+  {
+   "site_code": "SYN-026",
+   "region": "Pre-Alps",
+   "nearest_site": "SYN-030",
+   "distance_m": 6374
+  },
+  {
+   "site_code": "SYN-033",
+   "region": "Alps",
+   "nearest_site": "SYN-040",
+   "distance_m": 6315
+  },
+  {
+   "site_code": "SYN-040",
+   "region": "Alps",
+   "nearest_site": "SYN-033",
+   "distance_m": 6315
+  },
+  {
+   "site_code": "SYN-048",
+   "region": "Oltrepo Pavese",
+   "nearest_site": "SYN-045",
+   "distance_m": 5640
+  },
+  {
+   "site_code": "SYN-020",
+   "region": "Po plain east",
+   "nearest_site": "SYN-021",
+   "distance_m": 5243
+  },
+  {
+   "site_code": "SYN-025",
+   "region": "Pre-Alps",
+   "nearest_site": "SYN-028",
+   "distance_m": 4925
+  },
+  {
+   "site_code": "SYN-028",
+   "region": "Pre-Alps",
+   "nearest_site": "SYN-025",
+   "distance_m": 4925
+  },
+  {
+   "site_code": "SYN-001",
+   "region": "Milan urban",
+   "nearest_site": "SYN-005",
+   "distance_m": 4617
+  },
+  {
+   "site_code": "SYN-005",
+   "region": "Milan urban",
+   "nearest_site": "SYN-001",
+   "distance_m": 4617
+  },
+  {
+   "site_code": "SYN-042",
+   "region": "Oltrepo Pavese",
+   "nearest_site": "SYN-047",
+   "distance_m": 4370
+  },
+  {
+   "site_code": "SYN-047",
+   "region": "Oltrepo Pavese",
+   "nearest_site": "SYN-042",
+   "distance_m": 4370
+  },
+  {
+   "site_code": "SYN-015",
+   "region": "Po plain west",
+   "nearest_site": "SYN-016",
+   "distance_m": 4301
+  },
+  {
+   "site_code": "SYN-016",
+   "region": "Po plain west",
+   "nearest_site": "SYN-015",
+   "distance_m": 4301
+  },
+  {
+   "site_code": "SYN-043",
+   "region": "Oltrepo Pavese",
+   "nearest_site": "SYN-045",
+   "distance_m": 3898
+  },
+  {
+   "site_code": "SYN-045",
+   "region": "Oltrepo Pavese",
+   "nearest_site": "SYN-043",
+   "distance_m": 3898
+  },
+  {
+   "site_code": "SYN-030",
+   "region": "Pre-Alps",
+   "nearest_site": "SYN-031",
+   "distance_m": 3123
+  },
+  {
+   "site_code": "SYN-031",
+   "region": "Pre-Alps",
+   "nearest_site": "SYN-030",
+   "distance_m": 3123
+  },
+  {
+   "site_code": "SYN-002",
+   "region": "Milan urban",
+   "nearest_site": "SYN-004",
+   "distance_m": 3067
+  },
+  {
+   "site_code": "SYN-041",
+   "region": "Oltrepo Pavese",
+   "nearest_site": "SYN-044",
+   "distance_m": 2933
+  },
+  {
+   "site_code": "SYN-044",
+   "region": "Oltrepo Pavese",
+   "nearest_site": "SYN-041",
+   "distance_m": 2933
+  },
+  {
+   "site_code": "SYN-021",
+   "region": "Po plain east",
+   "nearest_site": "SYN-023",
+   "distance_m": 2634
+  },
+  {
+   "site_code": "SYN-023",
+   "region": "Po plain east",
+   "nearest_site": "SYN-021",
+   "distance_m": 2634
+  },
+  {
+   "site_code": "SYN-004",
+   "region": "Milan urban",
+   "nearest_site": "SYN-007",
+   "distance_m": 2074
+  },
+  {
+   "site_code": "SYN-007",
+   "region": "Milan urban",
+   "nearest_site": "SYN-004",
+   "distance_m": 2074
+  },
+  {
+   "site_code": "SYN-013",
+   "region": "Po plain west",
+   "nearest_site": "SYN-014",
+   "distance_m": 1407
+  },
+  {
+   "site_code": "SYN-014",
+   "region": "Po plain west",
+   "nearest_site": "SYN-013",
+   "distance_m": 1407
+  },
+  {
+   "site_code": "SYN-003",
+   "region": "Milan urban",
+   "nearest_site": "SYN-006",
+   "distance_m": 1127
+  },
+  {
+   "site_code": "SYN-006",
+   "region": "Milan urban",
+   "nearest_site": "SYN-003",
+   "distance_m": 1127
+  }
+ ],
+ "data_quality": {
+  "ok": 4662,
+  "missing": 90
+ }
+}

@@ -1,0 +1,6 @@
+indicator_code,name,unit,threshold,direction
+pm25,PM2.5 monthly mean,ug/m3,25.0,above
+no2,NO2 monthly mean,ug/m3,40.0,above
+ndvi,NDVI monthly median,index,0.35,below
+temp_anomaly,Temperature anomaly,degC,2.0,above
+nitrate,River nitrate,mg/L,25.0,above

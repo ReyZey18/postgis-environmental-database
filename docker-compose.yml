@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_DB: envdb
+      POSTGRES_USER: env
+      POSTGRES_PASSWORD: env  # local demo only; never reuse elsewhere
+    ports:
+      - "5433:5432"
+    volumes:
+      - envdb-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U env -d envdb"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  envdb-data:
